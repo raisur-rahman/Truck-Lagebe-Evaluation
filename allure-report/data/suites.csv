@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Sat Oct 18 18:30:33 BDT 2025","Sat Oct 18 18:30:41 BDT 2025","8256","TruckLagbe Automation Suite","TruckLagbe UI Flow Tests","tests.OpenAppTest","tests.OpenAppTest","verifyAppLaunchAndLogin","Verify app opens, logo and Login Page is displayed",""
+"passed","Sat Oct 18 18:30:51 BDT 2025","Sat Oct 18 18:31:35 BDT 2025","44154","TruckLagbe Automation Suite","TruckLagbe UI Flow Tests","tests.LoginTest","tests.LoginTest","testLoginFlowAndLogout","Verify full login flow and logout: onboarding → login → Google → home → profile → logout → login page",""
+"passed","Sat Oct 18 18:31:45 BDT 2025","Sat Oct 18 18:34:07 BDT 2025","141658","TruckLagbe Automation Suite","TruckLagbe UI Flow Tests","tests.TripTest","tests.TripTest","verifyUIAndAddTrips","Verify full UI flow: onboarding → login → create trip",""
