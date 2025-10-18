@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="TruckLagbe Automation Suite" verbose="1" parallel="false">
+
+    <test name="TruckLagbe UI Flow Tests">
+        <classes>
+            <!-- Run in logical order -->
+            <class name="tests.OpenAppTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.TripTest"/>
+        </classes>
+    </test>
+
+</suite>
